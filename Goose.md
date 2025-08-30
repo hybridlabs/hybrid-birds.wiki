@@ -22,3 +22,5 @@ Geese spawn in rivers and taigas, in groups of 1-3 Geese. They may spawn on land
 ***
 ## Behaviour
 Geese wander around, occasionally entering water and swimming on the surface. They will lay Goose Eggs every now and then.
+## Breeding
+Geese can be bred using wheat and raw cod.
