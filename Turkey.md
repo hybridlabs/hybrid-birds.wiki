@@ -21,7 +21,7 @@ Turkeys spawn in forests, dark forests, taigas, and old growth taigas, in groups
 | Feather | 100%        | 0-2       | 2-3       | 3-4       |
 ***
 ## Behaviour
-Turkeys wander around, occasionally entering water and swimming on the surface. They will lay Turkey Eggs every now and then.
+Turkeys wander around, occasionally laying Turkey Eggs every now and then.
 Turkeys can be fattened by feeding them wheat up to two times. Fatter turkeys move slower, but can drop more loot when killed.
 ## Breeding
 Turkeys can be bred using any seeds.
