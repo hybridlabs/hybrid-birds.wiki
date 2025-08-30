@@ -22,4 +22,6 @@ Guinea Fowls spawn in rivers and swamps, in groups of 1-3 Guinea Fowl.
 ***
 ## Behaviour
 Guinea Fowls wander around, occasionally laying Guinea Fowl Eggs every now and then.
+## Breeding
+Guinea Fowls can be bred using any seed.
 When bred, Guinea Fowl can produce between 1-4 Keets, making them a more efficient food source than regular chickens.
