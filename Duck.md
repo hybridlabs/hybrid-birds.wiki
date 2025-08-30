@@ -22,3 +22,5 @@ Ducks spawn in rivers and swamps, in groups of 1-3 Ducks. They may spawn on land
 ***
 ## Behaviour
 Ducks wander around, occasionally entering water and swimming on the surface. They will lay Duck Eggs every now and then.
+## Breeding
+Ducks can be bred using wheat and raw cod.
