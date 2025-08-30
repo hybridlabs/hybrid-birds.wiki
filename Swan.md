@@ -21,3 +21,5 @@ Swans spawn in rivers and cherry groves, in groups of 1-2 Swans. They may spawn 
 ***
 ## Behaviour
 Swans wander around, occasionally entering water and swimming on the surface. They will lay Swan Eggs every now and then.
+## Breeding
+Swans can be bred using wheat and raw cod.
